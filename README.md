@@ -1,7 +1,7 @@
-**PROJECT OVERVIEW**
+**PROJECT OVERVIEW**  
 This project evaluates deep learning and unsupervised learning techniques on an image dataset to distinguish between genuine and phishing websites using screenshot images. The solution uses MobileNetV2 feature embeddings extracted from images, followed by PCA, K-Means clustering, and an Autoencoder for anomaly detection.
 
-**Objective**
+**Objective**  
 To build and evaluate an image-based detection model that can help identify phishing websites by:
 - extracting meaningful image features using a pretrained CNN (MobileNetV2),
 - exploring clustering and anomaly detection methods,
